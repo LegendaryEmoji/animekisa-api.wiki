@@ -38,4 +38,4 @@ For other endpoints such as popular, check in routes folder located at the src f
 For changing the critical code, check utils.js, it has all the functions that are being used.  
 For cache related, check cache.js (be careful with this one, one mistake and you can ruin your whole device memory.)  
 
-If you are having problems with dubugging, try asking for help in support server or making a issue.
+If you are having problems with debugging, try asking for help in support server or making an issue.
